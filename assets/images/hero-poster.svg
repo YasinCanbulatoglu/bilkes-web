@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <radialGradient id="gradDark" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#13233f"/>
+      <stop offset="60%" stop-color="#0a1220"/>
+      <stop offset="100%" stop-color="#050911"/>
+    </radialGradient>
+    <linearGradient id="redAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c8102e" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#7a0a1a" stop-opacity="0.3"/>
+    </linearGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="rgba(255, 255, 255, 0.03)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#gradDark)"/>
+  <rect width="1920" height="1080" fill="url(#grid)"/>
+
+  <!-- Industrial decorative circles & cutting blade geometry -->
+  <g transform="translate(1350, 540)" opacity="0.12">
+    <circle r="420" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="12 12"/>
+    <circle r="320" fill="none" stroke="#c8102e" stroke-width="3"/>
+    <circle r="220" fill="none" stroke="#ffffff" stroke-width="1"/>
+    <!-- Blade teeth accents -->
+    <path d="M0 -340 L15 -315 L-15 -315 Z" fill="#c8102e"/>
+    <path d="M340 0 L315 15 L315 -15 Z" fill="#c8102e"/>
+    <path d="M0 340 L-15 315 L15 315 Z" fill="#c8102e"/>
+    <path d="M-340 0 L-315 -15 L-315 15 Z" fill="#c8102e"/>
+  </g>
+  
+  <!-- Subtle lighting flare -->
+  <ellipse cx="600" cy="300" rx="400" ry="250" fill="url(#redAccent)" opacity="0.15" filter="blur(60px)"/>
+</svg>
