@@ -9,6 +9,10 @@
   <em>Ankara Siteler merkezli Bilkes Kesici Takım İmalat San. Tic. Ltd. Şti. için React, TypeScript, Vite ve Tailwind CSS v4 ile geliştirilmiş modern, çok dilli kurumsal web uygulaması.</em>
 </p>
 
+<p align="center">
+  <img src="public/assets/images/preview.png" alt="BİLKES Kesici Takım Web Sitesi Önizleme" width="100%">
+</p>
+
 ---
 
 ## Öne Çıkan Özellikler
