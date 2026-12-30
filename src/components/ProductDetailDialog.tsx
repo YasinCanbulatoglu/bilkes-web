@@ -33,7 +33,7 @@ export function ProductDetailDialog({
                 <img
                   src={product.image}
                   alt={t[product.titleKey]}
-                  className="h-full w-full object-cover object-top"
+                  className="h-full w-full object-contain"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0b1636]/85 via-[#0b1636]/15 to-transparent" />
                 <Dialog.Close
